@@ -8,7 +8,9 @@ export const SkillsSection = () => {
   return (
     <Box>
       <Stack space="small">
-        <Heading level="4">Skills</Heading>
+        <Heading level="4" component="h2">
+          Skills
+        </Heading>
         <Inline space="xsmall">
           {categorisedSkills.map((category) =>
             category.skills.map((skill, index) => (

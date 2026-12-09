@@ -1,4 +1,5 @@
 import 'braid-design-system/reset';
+import '../styles/global.css';
 
 import { BraidProvider } from 'braid-design-system';
 import seekJobs from 'braid-design-system/themes/seekJobs';

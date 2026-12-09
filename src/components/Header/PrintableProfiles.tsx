@@ -19,10 +19,18 @@ const Profiles = () => {
         </Text>
       </Box>
       <Inline space="xxsmall" align="left" alignY="center">
-        <Logo href={seekHref} logo={<SeekLogo />} />
-        <Logo href={linkedInHref} logo={<LinkedInLogo />} />
-        <Logo href={youTubeHref} logo={<YouTubeLogo />} />
-        <Logo href={gitHubHref} logo={<GitHubLogo />} />
+        <Logo href={seekHref} label="SEEK profile" logo={<SeekLogo />} />
+        <Logo
+          href={linkedInHref}
+          label="LinkedIn profile"
+          logo={<LinkedInLogo />}
+        />
+        <Logo
+          href={youTubeHref}
+          label="YouTube channel"
+          logo={<YouTubeLogo />}
+        />
+        <Logo href={gitHubHref} label="GitHub profile" logo={<GitHubLogo />} />
       </Inline>
     </Inline>
   );

@@ -4,6 +4,8 @@ export const SeekLogo = () => (
     width="100"
     height="25"
     viewBox="0 0 212.789 83.777"
+    aria-hidden="true"
+    focusable="false"
   >
     <title>SEEK logo</title>
     <path

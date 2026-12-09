@@ -14,11 +14,13 @@ export const ProfessionalExperienceSection = () => {
           style={{ breakInside: 'avoid' }}
         >
           <Spread space="small" alignY="center">
-            <Text size="large" weight="strong" maxLines={4}>
+            <Text component="h3" size="large" weight="strong" maxLines={4}>
               {experience.employer}
             </Text>
-            <Box width='full' display='flex' gap="small" alignItems="center">
-              <Badge weight='strong' tone='positive'>{experience.workMode}</Badge>
+            <Box width="full" display="flex" gap="small" alignItems="center">
+              <Badge weight="strong" tone="positive">
+                {experience.workMode}
+              </Badge>
               <Text size="large" weight="strong" align="right" maxLines={2}>
                 {experience.location}
               </Text>
@@ -35,16 +37,18 @@ export const ProfessionalExperienceSection = () => {
           </Spread>
           <Box marginY="small">
             <List space="xsmall">
-              {experience.rolesAndAchievements.map((roleAndAchievement, index) => (
-                Object.entries(roleAndAchievement).map(([key, value]) => (
-                  <Text key={`roleAndAchievement-${index}`} size="small">
-                    <Strong>
-                      {`${key}: `}
-                    </Strong>
-                    {`${value}`}
-                  </Text>
-                ))
-              ))}
+              {experience.rolesAndAchievements.map(
+                (roleAndAchievement, achievementIndex) =>
+                  Object.entries(roleAndAchievement).map(([key, value]) => (
+                    <Text
+                      key={`roleAndAchievement-${achievementIndex}`}
+                      size="small"
+                    >
+                      <Strong>{`${key}: `}</Strong>
+                      {`${value}`}
+                    </Text>
+                  )),
+              )}
             </List>
           </Box>
         </Box>

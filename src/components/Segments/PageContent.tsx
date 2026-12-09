@@ -43,7 +43,7 @@ export const PageContent = () => {
         <Box height="touchable" />
         <TabsProvider id="tabs">
           <Stack space="xxsmall">
-            <Tabs align="center" label="tabs-for-resume-item">
+            <Tabs align="center" label="Resume sections">
               {pageContents.map(({ icon, tabLabel }) => (
                 <Tab key={tabLabel} icon={icon}>
                   {tabLabel}
@@ -53,7 +53,7 @@ export const PageContent = () => {
             <TabPanels>
               {pageContents.map(({ component, tabLabel }) => (
                 <TabPanel key={tabLabel}>
-                  <SectionWrapper>{component}</SectionWrapper>
+                  <SectionWrapper title={tabLabel}>{component}</SectionWrapper>
                 </TabPanel>
               ))}
             </TabPanels>

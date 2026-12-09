@@ -8,6 +8,8 @@ export const YouTubeLogo = () => (
     id="Layer_1"
     version="1.1"
     viewBox="-57.15 -21.25 495.3 127.5"
+    aria-hidden="true"
+    focusable="false"
   >
     <title>YouTube logo</title>
     <g id="g7433">

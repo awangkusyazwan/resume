@@ -1,5 +1,6 @@
 import {
   IconMail,
+  HiddenVisually,
   TextLink,
   IconPhone,
   IconGlobe,
@@ -14,7 +15,7 @@ const PrintablePointsOfContact = () => {
     useResumeData();
   return (
     <>
-      <Inline space="xxsmall">
+      <Inline space="xsmall">
         <Text
           weight="strong"
           tone="promote"
@@ -24,17 +25,20 @@ const PrintablePointsOfContact = () => {
           Points-of-contact
         </Text>
         <Text size="small" icon={<IconMail tone="positive" />}>
-          <TextLink href={emailHref} aria-label="email">
+          <TextLink href={emailHref}>
+            <HiddenVisually>Email: </HiddenVisually>
             {email}
           </TextLink>
         </Text>
         <Text size="small" icon={<IconPhone tone="positive" />}>
-          <TextLink href={telNoHref} aria-label="phone-number">
+          <TextLink href={telNoHref}>
+            <HiddenVisually>Phone: </HiddenVisually>
             {phoneNumber}
           </TextLink>
         </Text>
         <Text size="small" icon={<IconGlobe tone="positive" />}>
-          <TextLink href={websiteHref} aria-label="website">
+          <TextLink href={websiteHref}>
+            <HiddenVisually>Website: </HiddenVisually>
             {website}
           </TextLink>
         </Text>

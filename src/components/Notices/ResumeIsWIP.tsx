@@ -14,7 +14,10 @@ export const ResumeIsWIP = () => {
       <Reveal>
         <Alert tone="positive" onClose={handleCloseNotice} closeLabel="Close">
           <Spread space="medium" direction="vertical">
-            <Heading level="4"> Welcome to my online resume!</Heading>
+            <Heading level="4" component="h2">
+              {' '}
+              Welcome to my online resume!
+            </Heading>
             <Text>
               This resume is still a work-in-progress, <em>except</em> for the
               header of the resume.

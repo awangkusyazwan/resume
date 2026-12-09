@@ -14,7 +14,7 @@ export const VolunteeringInterestSection = () => {
           style={{ breakInside: 'avoid' }}
         >
           <Spread space="small" alignY="center">
-            <Text size="large" weight="strong">
+            <Text component="h3" size="large" weight="strong">
               {volunteeringExperience.organization}
             </Text>
             <Text size="large" weight="strong" align="right">

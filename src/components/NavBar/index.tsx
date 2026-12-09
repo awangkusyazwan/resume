@@ -4,6 +4,7 @@ import {
   ButtonLink,
   ContentBlock,
   Hidden,
+  HiddenVisually,
   IconNewWindow,
   IconPrint,
   Inline,
@@ -86,7 +87,12 @@ const NavBar = () => {
                   {nickname}&apos;s Resume
                 </Text>
                 <Toggle
-                  label={<IconDarkMode />}
+                  label={
+                    <>
+                      <IconDarkMode />
+                      <HiddenVisually>Dark mode</HiddenVisually>
+                    </>
+                  }
                   size="small"
                   on={isDark}
                   onChange={handleColorModeChange}
@@ -109,6 +115,7 @@ const NavBar = () => {
                   icon={<IconNewWindow />}
                 >
                   Portfolio
+                  <HiddenVisually> (opens in a new tab)</HiddenVisually>
                 </ButtonLink>
               </Inline>
             </Stack>
@@ -126,12 +133,16 @@ const NavBar = () => {
               </Text>
               <Inline space="small" alignY="center">
                 <Toggle
-                  togglePosition='trailing'
-                  label={<IconDarkMode />}
+                  togglePosition="trailing"
+                  label={
+                    <>
+                      <IconDarkMode />
+                      <HiddenVisually>Dark mode</HiddenVisually>
+                    </>
+                  }
                   size="small"
                   on={isDark}
                   onChange={handleColorModeChange}
-
                 />
                 <ButtonIcon
                   icon={<IconPrint />}
@@ -149,6 +160,7 @@ const NavBar = () => {
                   icon={<IconNewWindow />}
                 >
                   Portfolio
+                  <HiddenVisually> (opens in a new tab)</HiddenVisually>
                 </ButtonLink>
               </Inline>
             </Box>

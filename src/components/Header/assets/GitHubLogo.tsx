@@ -4,6 +4,8 @@ export const GitHubLogo = () => (
     height="25"
     width="100"
     viewBox="0 0 1000 410"
+    aria-hidden="true"
+    focusable="false"
   >
     <path
       transform="translate(156.85 85.797)"

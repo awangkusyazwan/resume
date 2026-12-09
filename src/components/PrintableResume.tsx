@@ -10,16 +10,22 @@ import VolunteeringInterestSection from 'src/components/Sections/VolunteeringInt
 const PrintableResume = () => (
   <PageBlock component="main" width="medium">
     <PrintableResumeHeader />
-    <Text>PROFESSIONAL EXPERIENCE</Text>
+    <Text component="h2" weight="strong">
+      PROFESSIONAL EXPERIENCE
+    </Text>
     <hr />
     <ProfessionalExperienceSection />
     <Box style={{ breakInside: 'avoid' }} paddingTop="xxsmall">
-      <Text>ACADEMICS AND CERTIFICATIONS</Text>
+      <Text component="h2" weight="strong">
+        ACADEMICS AND CERTIFICATIONS
+      </Text>
       <hr />
       <AcademicAndCredentialsSection />
     </Box>
     <Box style={{ breakInside: 'avoid' }} paddingTop="xxsmall">
-      <Text>VOLUNTEERING AND INTERESTS</Text>
+      <Text component="h2" weight="strong">
+        VOLUNTEERING AND INTERESTS
+      </Text>
       <hr />
       <VolunteeringInterestSection />
     </Box>

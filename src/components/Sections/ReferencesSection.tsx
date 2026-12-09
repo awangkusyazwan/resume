@@ -8,7 +8,9 @@ export const ReferencesSection = () => (
       }}
     />
     <Stack space="small">
-      <Heading level="4">References</Heading>
+      <Heading level="4" component="h2">
+        References
+      </Heading>
       <Alert tone="info">
         <Text>References available upon request</Text>
       </Alert>

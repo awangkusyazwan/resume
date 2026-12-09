@@ -15,7 +15,7 @@ export const AcademicAndCredentialsSection = () => {
           style={{ breakInside: 'avoid' }}
         >
           <Spread space="small" alignY="center">
-            <Text size="large" weight="strong">
+            <Text component="h3" size="large" weight="strong">
               {academicBackground.institution}
             </Text>
             <Text size="large" weight="strong" align="right">
@@ -57,7 +57,7 @@ export const AcademicAndCredentialsSection = () => {
           marginBottom="medium"
           style={{ breakInside: 'avoid' }}
         >
-          <Text size="large" weight="strong">
+          <Text component="h3" size="large" weight="strong">
             {professionalCredential.title}
           </Text>
           <Box marginY="xxsmall" />
@@ -88,7 +88,7 @@ export const AcademicAndCredentialsSection = () => {
           style={{ breakInside: 'avoid' }}
         >
           <Spread space="small" alignY="center">
-            <Text size="large" weight="strong">
+            <Text component="h3" size="large" weight="strong">
               {certification.title}
             </Text>
             <Badge tone="info">{certification.type}</Badge>
